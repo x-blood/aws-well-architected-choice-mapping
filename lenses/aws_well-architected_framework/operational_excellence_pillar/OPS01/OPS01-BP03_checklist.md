@@ -1,7 +1,7 @@
-# OPS01-BP03 Evaluate governance requirements - Checklist
+# OPS01-BP03 ガバナンス要件の評価 - チェックリスト
 
-## Implementation Guidance Checklist
+## ガバナンス要件の特定と実装
 
-- [ ] Identify governance requirement by working with stakeholders and governance organizations.
-- [ ] Include governance requirements into your workload.
-- [ ] Be able to demonstrate proof that you've followed governance requirements.
+- [ ] ステークホルダーおよびガバナンス組織と協力してガバナンス要件を特定する
+- [ ] ガバナンス要件をワークロードに含める
+- [ ] ガバナンス要件に従ったことを証明できるようにする

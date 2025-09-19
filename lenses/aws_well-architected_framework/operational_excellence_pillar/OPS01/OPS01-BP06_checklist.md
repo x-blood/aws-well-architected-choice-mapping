@@ -1,10 +1,10 @@
-# OPS01-BP06 Evaluate tradeoffs while managing benefits and risks - Checklist
+# OPS01-BP06 利益とリスクを管理しながらトレードオフを評価 - チェックリスト
 
-## Implementation Guidance Checklist
+## 利益とリスクの管理
 
-- [ ] Define a governing body that drives the requirements for key decision-making.
-- [ ] Ensure decisions are made and prioritized based on how they benefit the organization, with an understanding of the risks involved.
-- [ ] Use accurate information for making organizational decisions.
-- [ ] Base decisions on solid measurements and defined by common industry practices of cost benefit analysis.
-- [ ] Strike a balance between centralized and decentralized authority when making decisions.
-- [ ] Understand how each choice impacts defined strategies and desired business outcomes.
+- [ ] 利益とリスクの管理は、重要な意思決定の要件を推進する統治機関によって定義される
+- [ ] 組織にどのような利益をもたらすかに基づいて、関連するリスクを理解した上で意思決定を行い、優先順位を付ける
+- [ ] 組織の意思決定を行うために正確な情報が重要である
+- [ ] これは確実な測定に基づき、費用便益分析の一般的な業界慣行によって定義される
+- [ ] このような意思決定を行うために、中央集権的権限と分散的権限のバランスを取る
+- [ ] 各選択が定義された戦略と望ましいビジネス成果にどのような影響を与えるかを理解することが重要である

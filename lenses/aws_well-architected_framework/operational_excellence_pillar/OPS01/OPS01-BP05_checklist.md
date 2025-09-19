@@ -1,15 +1,11 @@
-# OPS01-BP05 Evaluate threat landscape - Checklist
+# OPS01-BP05 脅威の状況の評価 - チェックリスト
 
-## Implementation Guidance Checklist
+## 脅威の状況の評価
 
-### Evaluate threat landscape
+- [ ] ビジネスに対する脅威（競合、ビジネスリスクと責任、運用リスク、情報セキュリティ脅威など）を評価し、努力を集中する場所を決定する際にその影響を含める
 
-- [ ] Evaluate threats to the business (for example, competition, business risk and liabilities, operational risks, and information security threats), so that you can include their impact when determining where to focus efforts.
-- [ ] Review AWS Latest Security Bulletins.
-- [ ] Utilize AWS Trusted Advisor.
+## 脅威モデルの維持
 
-### Maintain a threat model
-
-- [ ] Establish and maintain a threat model identifying potential threats, planned and in place mitigations, and their priority.
-- [ ] Review the probability of threats manifesting as incidents, the cost to recover from those incidents and the expected harm caused, and the cost to prevent those incidents.
-- [ ] Revise priorities as the contents of the threat model change.
+- [ ] 潜在的な脅威、計画済みおよび実装済みの軽減策、およびその優先度を特定する脅威モデルを確立し維持する
+- [ ] 脅威がインシデントとして顕在化する確率、それらのインシデントから回復するコスト、予想される被害、およびそれらのインシデントを防ぐコストを確認する
+- [ ] 脅威モデルの内容が変更されるにつれて優先度を修正する

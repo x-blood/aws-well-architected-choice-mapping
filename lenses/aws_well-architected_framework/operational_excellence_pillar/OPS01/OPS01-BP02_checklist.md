@@ -1,8 +1,20 @@
-# OPS01-BP02 Evaluate internal customer needs - Checklist
+# OPS01-BP02 内部顧客ニーズの評価 - チェックリスト
 
-## Implementation Guidance Checklist
+## ビジネスニーズの理解
 
-- [ ] Business success is created by shared goals and understanding across stakeholders including business, development, and operations teams.
-- [ ] Engage key stakeholders, including business, development, and operations teams, to discuss goals, needs, and priorities of internal customers.
-- [ ] Ensure that you have a thorough understanding of the operational support that is required to achieve business and customer outcomes.
-- [ ] Establish shared understanding of the business functions of the workload, the roles of each of the teams in operating the workload, and how these factors support shared business goals across internal and external customers.
+- [ ] ビジネス、開発、運用チームを含むステークホルダー間で共有された目標と理解を通じてビジネス成功を創出する
+
+## 内部顧客のビジネス目標、ニーズ、優先事項の確認
+
+- [ ] 内部顧客の目標、ニーズ、優先事項について議論するために、ビジネス、開発、運用チームを含む主要なステークホルダーと関与する
+- [ ] ビジネスと顧客の成果を達成するために必要な運用サポートについて十分な理解を確保する
+
+## 共通理解の確立
+
+- [ ] ワークロードのビジネス機能についての共通理解を確立する
+- [ ] ワークロードの運用における各チームの役割についての共通理解を確立する
+- [ ] これらの要因が内部および外部顧客全体にわたる共有ビジネス目標をどのようにサポートするかについての共通理解を確立する
+
+## 参考資料
+
+- [AWS Well-Architected Framework - OPS01-BP02](https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_priorities_int_cust_needs.html)

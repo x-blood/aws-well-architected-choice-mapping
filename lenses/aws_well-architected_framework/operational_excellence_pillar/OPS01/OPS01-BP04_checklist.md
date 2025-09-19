@@ -1,7 +1,7 @@
-# OPS01-BP04 Evaluate compliance requirements - Checklist
+# OPS01-BP04 コンプライアンス要件の評価 - チェックリスト
 
-## Implementation Guidance Checklist
+## コンプライアンス要件の組み込み
 
-- [ ] Incorporate compliance requirements into your architecture design process.
-- [ ] Ensure team members are aware of the required compliance framework.
-- [ ] Validate compliance in line with the framework.
+- [ ] コンプライアンス要件をアーキテクチャ設計プロセスに組み込む
+- [ ] チームメンバーが必要なコンプライアンスフレームワークを認識している
+- [ ] フレームワークに沿ってコンプライアンスを検証する
