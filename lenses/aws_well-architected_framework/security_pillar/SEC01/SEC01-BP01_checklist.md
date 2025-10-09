@@ -25,7 +25,3 @@
 - [ ] 組織に受け入れられたアカウントに自動的に適用される統合された必須セキュリティ制御を実装する
 - [ ] 特定のOUセットに対してオンまたはオフにできるオプション制御を設定する
 - [ ] AWS Control Tower Account Factoryを使用して、組織内で事前承認されたベースラインと設定オプションを含むアカウントの自動デプロイメントを提供する
-
-## 参考資料
-
-- [AWS Well-Architected Framework - SEC01-BP01](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/sec_securely_operate_multi_accounts.html)

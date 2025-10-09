@@ -6,7 +6,3 @@
 - [ ] データ分類に基づくストレージ戦略を策定する
 - [ ] データ分類の自動化を推進する
 - [ ] データ分類の精度を継続的に向上させる
-
-## 参考資料
-
-- [AWS Well-Architected Framework - COST05-BP02](https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_select_service_analyze_all.html)

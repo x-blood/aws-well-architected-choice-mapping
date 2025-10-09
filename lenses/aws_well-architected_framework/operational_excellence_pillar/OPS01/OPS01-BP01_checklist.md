@@ -14,7 +14,3 @@
 - [ ] ワークロードのビジネス機能についての共通理解を確立する
 - [ ] ワークロードの運用における各チームの役割についての共通理解を確立する
 - [ ] これらの要因が内部および外部顧客全体にわたる共有ビジネス目標をどのようにサポートするかについての共通理解を確立する
-
-## 参考資料
-
-- [AWS Well-Architected Framework - OPS01-BP01](https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_priorities_ext_cust_needs.html)
