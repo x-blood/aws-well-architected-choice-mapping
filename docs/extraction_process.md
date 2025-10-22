@@ -1,110 +1,31 @@
-# AWS Well-Architected Framework Best Practice Extraction Process
+# AWS Well-Architected Framework ベストプラクティス処理プロセス
 
-## Overview
+## 概要
 
-This document describes the process used to extract AWS Well-Architected Framework Operational Excellence Pillar best practices from PDF documents and convert them into structured markdown files and Japanese checklists.
+このドキュメントでは、AWS Well-Architected FrameworkのベストプラクティスをPDFドキュメントから手作業で抽出し、構造化された日本語チェックリストに変換する手動プロセスについて説明します。
 
-## Process Flow
+## 運用の流れ
 
-### 1. PDF Content Extraction
-- Use `pdfplumber` library to read PDF content
-- Search for specific OPS best practice sections (e.g., OPS01-BP01, OPS02-BP01)
-- Extract content from "Implementation guidance" sections
-- Handle multi-page content by checking subsequent pages
+### 1. チェックリストの生成
+- Implementation guidanceから実行可能なチェックリスト項目を作成
+- 技術的精度を保持しながら日本語に翻訳
+- 実用的な使用のためにチェックボックス項目として書式設定
+- 適切なディレクトリ構造に保存
 
-### 2. Content Parsing
-Extract the following sections from each best practice:
-- **Title**: The best practice identifier and name
-- **Description**: Main description paragraph
-- **Desired outcome**: Bulleted list of expected outcomes
-- **Common anti-patterns**: Examples of what not to do
-- **Benefits**: Why this best practice matters
-- **Risk level**: High/Medium/Low risk if not implemented
-- **Implementation guidance**: Detailed steps and recommendations
-- **Resources**: Related best practices and documentation
+### 2. BP-IPマッピング情報の生成
+- `complete_bp_mapping.py`を使用してBP-Choice IDマッピングを生成
+- 手作業チェックリストをAWS Well-Architected APIデータと接続
+- ベストプラクティス情報へのプログラマティックアクセスを有効化
 
-### 3. Markdown File Generation
-- Create structured markdown files in `prepare/` directory
-- Format content with proper headers and bullet points
-- Maintain original English content without translation
+## プロセスガイドライン
 
-### 4. Japanese Checklist Creation
-- Extract actionable items from Implementation guidance
-- Translate to Japanese
-- Create checkbox format for practical use
-- Save in appropriate OPS directory structure
+### Implementation Guidanceからチェックリストへ
+1. **アクション項目の特定**: 命令文と推奨事項を探す
+2. **1文 = 1チェックボックス**: 複雑な文を個別のアクションに分割
+3. **技術的精度の維持**: AWSサービス名と技術用語を保持
+4. **関連項目のグループ化**: 論理的なセクションヘッダーの下に整理
 
-## Key Code Patterns
-
-### PDF Search Pattern
-```python
-# Search for best practice with Implementation guidance
-if page_text and f'OPS{section}-BP{number}' in page_text and 'Implementation guidance' in page_text:
-    # Extract content
-```
-
-### Content Boundary Detection
-```python
-# Stop at next best practice or OPS section
-next_bp = f"OPS{section}-BP{next_number}"
-next_ops = f"OPS{next_section}-"
-if (next_bp in line and current_bp not in line) or (next_ops in line):
-    break
-```
-
-### Multi-page Handling
-```python
-# Check next page if content continues
-if capture and page_num + 1 < len(pdf.pages):
-    next_page = pdf.pages[page_num + 1]
-    # Continue extraction until boundary found
-```
-
-## Directory Structure
-
-```
-project/
-├── docs/
-│   └── wellarchitected-operational-excellence-pillar.pdf
-├── prepare/
-│   ├── OPS01-BP01.md
-│   ├── OPS01-BP02.md
-│   └── ...
-├── lenses/aws_well-architected_framework/operational_excellence_pillar/
-│   ├── OPS01/
-│   │   ├── OPS01-BP01_checklist.md
-│   │   └── ...
-│   ├── OPS02/
-│   └── OPS03/
-└── scripts/
-    └── extract_ops_bp.py
-```
-
-## Usage Examples
-
-### Manual Extraction (AI-assisted)
-```python
-# Extract specific best practice
-content = extract_ops_bp_content(pdf_path, "01", "01")  # OPS01-BP01
-```
-
-### Batch Processing
-```bash
-# Process multiple best practices
-for bp in {01..06}; do
-    python scripts/extract_ops_bp.py docs/wellarchitected-operational-excellence-pillar.pdf 01 $bp
-done
-```
-
-## Translation Guidelines
-
-### Implementation Guidance to Checklist
-1. **Identify Action Items**: Look for imperative statements and recommendations
-2. **One Sentence = One Checkbox**: Break complex sentences into discrete actions
-3. **Maintain Technical Accuracy**: Preserve AWS service names and technical terms
-4. **Group Related Items**: Organize under logical section headers
-
-### Japanese Translation Patterns
+### 日本語翻訳パターン
 - **Understand** → 理解する
 - **Identify** → 特定する  
 - **Establish** → 確立する
@@ -112,34 +33,33 @@ done
 - **Implement** → 実装する
 - **Provide** → 提供する
 
-## Quality Assurance
+## BP Choice マッピングについて
+手作業とAWS APIを接続するためにマッピングスクリプトを使用：
 
-### Content Validation
-- Verify all sections are extracted completely
-- Check for proper boundary detection between best practices
-- Ensure Implementation guidance is captured accurately
+```bash
+python3 scripts/complete_bp_mapping.py
+```
 
-### Checklist Validation  
-- Each checklist item should be actionable
-- Items should be specific and measurable
-- Japanese translation should be natural and accurate
-- Technical terms should remain consistent
+これにより以下を含む`bp_choice_mapping.json`が生成されます：
+- BP IDからChoice IDへのマッピング
+- ピラーと質問情報
+- API互換データ構造
 
-## Future Enhancements
+### 前提条件
+- AWSプロファイル`xblood`が設定済み
+- 東京リージョンにテストワークロード
+- `mapping_url.json`が手作業で維持されている
 
-1. **Automated Translation**: Integrate translation API for consistency
-2. **Template Standardization**: Create templates for different best practice types
-3. **Validation Scripts**: Automated checks for content completeness
-4. **Multi-language Support**: Extend beyond Japanese translation
+## 品質保証のために
 
-## Troubleshooting
+### コンテンツ検証
+- Implementation guidanceが正確にキャプチャされていることを確認
+- 全ベストプラクティスにわたる完全性をチェック
+- 一貫した書式設定と構造を確保
 
-### Common Issues
-- **Missing Content**: Check PDF page boundaries and search patterns
-- **Incomplete Extraction**: Verify multi-page handling logic
-- **Translation Inconsistency**: Use standardized term dictionary
+### チェックリスト検証  
+- 各チェックリスト項目は実行可能であるべき
+- 項目は具体的で測定可能であるべき
+- 日本語翻訳は自然で正確であるべき
+- 技術用語は一貫性を保つべき
 
-### Debug Tips
-- Print page numbers where content is found
-- Log boundary detection events
-- Validate extracted content length and structure

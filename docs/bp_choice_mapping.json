@@ -1,0 +1,2151 @@
+{
+  "COST01-BP01": {
+    "choice_id": "cost_cloud_financial_management_function",
+    "pillar": "costOptimization",
+    "question_id": "cloud-financial-management",
+    "title": "Establish ownership of cost optimization",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_cloud_financial_management_function.html"
+  },
+  "COST01-BP02": {
+    "choice_id": "cost_cloud_financial_management_partnership",
+    "pillar": "costOptimization",
+    "question_id": "cloud-financial-management",
+    "title": "Establish a partnership between finance and technology",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_cloud_financial_management_partnership.html"
+  },
+  "COST01-BP03": {
+    "choice_id": "cost_cloud_financial_management_budget_forecast",
+    "pillar": "costOptimization",
+    "question_id": "cloud-financial-management",
+    "title": "Establish cloud budgets and forecasts",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_cloud_financial_management_budget_forecast.html"
+  },
+  "COST01-BP04": {
+    "choice_id": "cost_cloud_financial_management_cost_awareness",
+    "pillar": "costOptimization",
+    "question_id": "cloud-financial-management",
+    "title": "Implement cost awareness in your organizational processes",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_cloud_financial_management_cost_awareness.html"
+  },
+  "COST01-BP05": {
+    "choice_id": "cost_cloud_financial_management_usage_report",
+    "pillar": "costOptimization",
+    "question_id": "cloud-financial-management",
+    "title": "Report and notify on cost optimization",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_cloud_financial_management_usage_report.html"
+  },
+  "COST01-BP06": {
+    "choice_id": "cost_cloud_financial_management_proactive_process",
+    "pillar": "costOptimization",
+    "question_id": "cloud-financial-management",
+    "title": "Monitor cost proactively",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_cloud_financial_management_proactive_process.html"
+  },
+  "COST01-BP07": {
+    "choice_id": "cost_cloud_financial_management_scheduled",
+    "pillar": "costOptimization",
+    "question_id": "cloud-financial-management",
+    "title": "Keep up-to-date with new service releases",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_cloud_financial_management_scheduled.html"
+  },
+  "COST01-BP08": {
+    "choice_id": "cost_cloud_financial_management_culture",
+    "pillar": "costOptimization",
+    "question_id": "cloud-financial-management",
+    "title": "Create a cost-aware culture",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_cloud_financial_management_culture.html"
+  },
+  "COST01-BP09": {
+    "choice_id": "cost_cloud_financial_management_quantify_value",
+    "pillar": "costOptimization",
+    "question_id": "cloud-financial-management",
+    "title": "Quantify business value from cost optimization",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_cloud_financial_management_quantify_value.html"
+  },
+  "COST02-BP01": {
+    "choice_id": "cost_govern_usage_policies",
+    "pillar": "costOptimization",
+    "question_id": "govern-usage",
+    "title": "Develop policies based on your organization requirements",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_govern_usage_policies.html"
+  },
+  "COST02-BP02": {
+    "choice_id": "cost_govern_usage_goal_target",
+    "pillar": "costOptimization",
+    "question_id": "govern-usage",
+    "title": "Implement goals and targets",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_govern_usage_goal_target.html"
+  },
+  "COST02-BP03": {
+    "choice_id": "cost_govern_usage_account_structure",
+    "pillar": "costOptimization",
+    "question_id": "govern-usage",
+    "title": "Implement an account structure",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_govern_usage_account_structure.html"
+  },
+  "COST02-BP04": {
+    "choice_id": "cost_govern_usage_groups_roles",
+    "pillar": "costOptimization",
+    "question_id": "govern-usage",
+    "title": "Implement groups and role",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_govern_usage_groups_roles.html"
+  },
+  "COST02-BP05": {
+    "choice_id": "cost_govern_usage_controls",
+    "pillar": "costOptimization",
+    "question_id": "govern-usage",
+    "title": "Implement cost controls",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_govern_usage_controls.html"
+  },
+  "COST02-BP06": {
+    "choice_id": "cost_govern_usage_track_lifecycle",
+    "pillar": "costOptimization",
+    "question_id": "govern-usage",
+    "title": "Track project lifecycle",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_govern_usage_track_lifecycle.html"
+  },
+  "COST03-BP01": {
+    "choice_id": "cost_monitor_usage_detailed_source",
+    "pillar": "costOptimization",
+    "question_id": "monitor-usage",
+    "title": "Configure detailed information sources",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_monitor_usage_detailed_source.html"
+  },
+  "COST03-BP02": {
+    "choice_id": "cost_monitor_usage_org_information",
+    "pillar": "costOptimization",
+    "question_id": "monitor-usage",
+    "title": "Add organization information to cost and usage",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_monitor_usage_org_information.html"
+  },
+  "COST03-BP03": {
+    "choice_id": "cost_monitor_usage_define_attribution",
+    "pillar": "costOptimization",
+    "question_id": "monitor-usage",
+    "title": "Identify cost attribution categories",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_monitor_usage_define_attribution.html"
+  },
+  "COST03-BP04": {
+    "choice_id": "cost_monitor_usage_define_kpi",
+    "pillar": "costOptimization",
+    "question_id": "monitor-usage",
+    "title": "Establish organization metrics",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_monitor_usage_define_kpi.html"
+  },
+  "COST03-BP05": {
+    "choice_id": "cost_monitor_usage_config_tools",
+    "pillar": "costOptimization",
+    "question_id": "monitor-usage",
+    "title": "Configure billing and cost management tools",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_monitor_usage_config_tools.html"
+  },
+  "COST03-BP06": {
+    "choice_id": "cost_monitor_usage_allocate_outcome",
+    "pillar": "costOptimization",
+    "question_id": "monitor-usage",
+    "title": "Allocate costs based on workload metrics",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_monitor_usage_allocate_outcome.html"
+  },
+  "COST04-BP01": {
+    "choice_id": "cost_decomissioning_resources_track",
+    "pillar": "costOptimization",
+    "question_id": "decomissioning-resources",
+    "title": "Track resources over their life time",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_decomissioning_resources_track.html"
+  },
+  "COST04-BP02": {
+    "choice_id": "cost_decomissioning_resources_implement_process",
+    "pillar": "costOptimization",
+    "question_id": "decomissioning-resources",
+    "title": "Implement a decommissioning process",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_decomissioning_resources_implement_process.html"
+  },
+  "COST04-BP03": {
+    "choice_id": "cost_decomissioning_resources_decommission",
+    "pillar": "costOptimization",
+    "question_id": "decomissioning-resources",
+    "title": "Decommission resources",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_decomissioning_resources_decommission.html"
+  },
+  "COST04-BP04": {
+    "choice_id": "cost_decomissioning_resources_decomm_automated",
+    "pillar": "costOptimization",
+    "question_id": "decomissioning-resources",
+    "title": "Decommission resources automatically",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_decomissioning_resources_decomm_automated.html"
+  },
+  "COST04-BP05": {
+    "choice_id": "cost_decomissioning_resources_data_retention",
+    "pillar": "costOptimization",
+    "question_id": "decomissioning-resources",
+    "title": "Enforce data retention policies",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_decomissioning_resources_data_retention.html"
+  },
+  "COST05-BP01": {
+    "choice_id": "cost_select_service_requirements",
+    "pillar": "costOptimization",
+    "question_id": "select-service",
+    "title": "Identify organization requirements for cost",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_select_service_requirements.html"
+  },
+  "COST05-BP02": {
+    "choice_id": "cost_select_service_analyze_all",
+    "pillar": "costOptimization",
+    "question_id": "select-service",
+    "title": "Analyze all components of this workload",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_select_service_analyze_all.html"
+  },
+  "COST05-BP03": {
+    "choice_id": "cost_select_service_thorough_analysis",
+    "pillar": "costOptimization",
+    "question_id": "select-service",
+    "title": "Perform a thorough analysis of each component",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_select_service_thorough_analysis.html"
+  },
+  "COST05-BP04": {
+    "choice_id": "cost_select_service_licensing",
+    "pillar": "costOptimization",
+    "question_id": "select-service",
+    "title": "Select software with cost effective licensing",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_select_service_licensing.html"
+  },
+  "COST05-BP05": {
+    "choice_id": "cost_select_service_select_for_cost",
+    "pillar": "costOptimization",
+    "question_id": "select-service",
+    "title": "Select components of this workload to optimize cost in line with organization priorities",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_select_service_select_for_cost.html"
+  },
+  "COST05-BP06": {
+    "choice_id": "cost_select_service_analyze_over_time",
+    "pillar": "costOptimization",
+    "question_id": "select-service",
+    "title": "Perform cost analysis for different usage over time",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_select_service_analyze_over_time.html"
+  },
+  "COST06-BP01": {
+    "choice_id": "cost_type_size_number_resources_cost_modeling",
+    "pillar": "costOptimization",
+    "question_id": "type-size-number-resources",
+    "title": "Perform cost modeling",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_type_size_number_resources_cost_modeling.html"
+  },
+  "COST06-BP02": {
+    "choice_id": "cost_type_size_number_resources_data",
+    "pillar": "costOptimization",
+    "question_id": "type-size-number-resources",
+    "title": "Select resource type, size, and number based on data",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_type_size_number_resources_data.html"
+  },
+  "COST06-BP03": {
+    "choice_id": "cost_type_size_number_resources_metrics",
+    "pillar": "costOptimization",
+    "question_id": "type-size-number-resources",
+    "title": "Select resource type, size, and number automatically based on metrics",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_type_size_number_resources_metrics.html"
+  },
+  "COST06-BP04": {
+    "choice_id": "cost_type_size_number_resources_shared",
+    "pillar": "costOptimization",
+    "question_id": "type-size-number-resources",
+    "title": "Consider using shared resources",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_type_size_number_resources_shared.html"
+  },
+  "COST07-BP01": {
+    "choice_id": "cost_pricing_model_analysis",
+    "pillar": "costOptimization",
+    "question_id": "pricing-model",
+    "title": "Perform pricing model analysis",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_pricing_model_analysis.html"
+  },
+  "COST07-BP02": {
+    "choice_id": "cost_pricing_model_region_cost",
+    "pillar": "costOptimization",
+    "question_id": "pricing-model",
+    "title": "Choose Regions based on cost",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_pricing_model_region_cost.html"
+  },
+  "COST07-BP03": {
+    "choice_id": "cost_pricing_model_third_party",
+    "pillar": "costOptimization",
+    "question_id": "pricing-model",
+    "title": "Select third-party agreements with cost-efficient terms",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_pricing_model_third_party.html"
+  },
+  "COST07-BP04": {
+    "choice_id": "cost_pricing_model_implement_models",
+    "pillar": "costOptimization",
+    "question_id": "pricing-model",
+    "title": "Implement pricing models for all components of this workload",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_pricing_model_implement_models.html"
+  },
+  "COST07-BP05": {
+    "choice_id": "cost_pricing_model_master_analysis",
+    "pillar": "costOptimization",
+    "question_id": "pricing-model",
+    "title": "Perform pricing model analysis at the management account level",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_pricing_model_master_analysis.html"
+  },
+  "COST08-BP01": {
+    "choice_id": "cost_data_transfer_modeling",
+    "pillar": "costOptimization",
+    "question_id": "data-transfer",
+    "title": "Perform data transfer modeling",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_data_transfer_modeling.html"
+  },
+  "COST08-BP02": {
+    "choice_id": "cost_data_transfer_optimized_components",
+    "pillar": "costOptimization",
+    "question_id": "data-transfer",
+    "title": "Select components to optimize data transfer cost",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_data_transfer_optimized_components.html"
+  },
+  "COST08-BP03": {
+    "choice_id": "cost_data_transfer_implement_services",
+    "pillar": "costOptimization",
+    "question_id": "data-transfer",
+    "title": "Implement services to reduce data transfer costs",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_data_transfer_implement_services.html"
+  },
+  "COST09-BP01": {
+    "choice_id": "cost_manage_demand_resources_cost_analysis",
+    "pillar": "costOptimization",
+    "question_id": "manage-demand-resources",
+    "title": "Perform an analysis on the workload demand",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_manage_demand_resources_cost_analysis.html"
+  },
+  "COST09-BP02": {
+    "choice_id": "cost_manage_demand_resources_buffer_throttle",
+    "pillar": "costOptimization",
+    "question_id": "manage-demand-resources",
+    "title": "Implement a buffer or throttle to manage demand",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_manage_demand_resources_buffer_throttle.html"
+  },
+  "COST09-BP03": {
+    "choice_id": "cost_manage_demand_resources_dynamic",
+    "pillar": "costOptimization",
+    "question_id": "manage-demand-resources",
+    "title": "Supply resources dynamically",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_manage_demand_resources_dynamic.html"
+  },
+  "COST10-BP01": {
+    "choice_id": "cost_evaluate_new_services_review_process",
+    "pillar": "costOptimization",
+    "question_id": "evaluate-new-services",
+    "title": "Develop a workload review process",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_evaluate_new_services_review_process.html"
+  },
+  "COST10-BP02": {
+    "choice_id": "cost_evaluate_new_services_review_workload",
+    "pillar": "costOptimization",
+    "question_id": "evaluate-new-services",
+    "title": "Review and analyze this workload regularly",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_evaluate_new_services_review_workload.html"
+  },
+  "COST11-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/cost_evaluate_cost_effort_automations_operations.html"
+  },
+  "OPS01-BP01": {
+    "choice_id": "ops_priorities_ext_cust_needs",
+    "pillar": "operationalExcellence",
+    "question_id": "priorities",
+    "title": "Evaluate external customer needs",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_priorities_ext_cust_needs.html"
+  },
+  "OPS01-BP02": {
+    "choice_id": "ops_priorities_int_cust_needs",
+    "pillar": "operationalExcellence",
+    "question_id": "priorities",
+    "title": "Evaluate internal customer needs",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_priorities_int_cust_needs.html"
+  },
+  "OPS01-BP03": {
+    "choice_id": "ops_priorities_governance_reqs",
+    "pillar": "operationalExcellence",
+    "question_id": "priorities",
+    "title": "Evaluate governance requirements",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_priorities_governance_reqs.html"
+  },
+  "OPS01-BP04": {
+    "choice_id": "ops_priorities_compliance_reqs",
+    "pillar": "operationalExcellence",
+    "question_id": "priorities",
+    "title": "Evaluate compliance requirements",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_priorities_compliance_reqs.html"
+  },
+  "OPS01-BP05": {
+    "choice_id": "ops_priorities_eval_threat_landscape",
+    "pillar": "operationalExcellence",
+    "question_id": "priorities",
+    "title": "Evaluate threat landscape",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_priorities_eval_threat_landscape.html"
+  },
+  "OPS01-BP06": {
+    "choice_id": "ops_priorities_eval_tradeoffs",
+    "pillar": "operationalExcellence",
+    "question_id": "priorities",
+    "title": "Evaluate tradeoffs while managing benefits and risks",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_priorities_eval_tradeoffs.html"
+  },
+  "OPS02-BP01": {
+    "choice_id": "ops_ops_model_def_resource_owners",
+    "pillar": "operationalExcellence",
+    "question_id": "ops-model",
+    "title": "Resources have identified owners",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_resource_owners.html"
+  },
+  "OPS02-BP02": {
+    "choice_id": "ops_ops_model_def_proc_owners",
+    "pillar": "operationalExcellence",
+    "question_id": "ops-model",
+    "title": "Processes and procedures have identified owners",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_proc_owners.html"
+  },
+  "OPS02-BP03": {
+    "choice_id": "ops_ops_model_def_activity_owners",
+    "pillar": "operationalExcellence",
+    "question_id": "ops-model",
+    "title": "Operations activities have identified owners responsible for their performance",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_activity_owners.html"
+  },
+  "OPS02-BP04": {
+    "choice_id": "ops_ops_model_def_responsibilities_ownership",
+    "pillar": "operationalExcellence",
+    "question_id": "ops-model",
+    "title": "Mechanisms exist to manage responsibilities and ownership",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_responsibilities_ownership.html"
+  },
+  "OPS02-BP05": {
+    "choice_id": "ops_ops_model_req_add_chg_exception",
+    "pillar": "operationalExcellence",
+    "question_id": "ops-model",
+    "title": "Mechanisms exist to request additions, changes, and exceptions",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_req_add_chg_exception.html"
+  },
+  "OPS02-BP06": {
+    "choice_id": "ops_ops_model_def_neg_team_agreements",
+    "pillar": "operationalExcellence",
+    "question_id": "ops-model",
+    "title": "Responsibilities between teams are predefined or negotiated",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_ops_model_def_neg_team_agreements.html"
+  },
+  "OPS03-BP01": {
+    "choice_id": "ops_org_culture_executive_sponsor",
+    "pillar": "operationalExcellence",
+    "question_id": "org-culture",
+    "title": "Provide executive sponsorship",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_org_culture_executive_sponsor.html"
+  },
+  "OPS03-BP02": {
+    "choice_id": "ops_org_culture_team_emp_take_action",
+    "pillar": "operationalExcellence",
+    "question_id": "org-culture",
+    "title": "Team members are empowered to take action when outcomes are at risk",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_org_culture_team_emp_take_action.html"
+  },
+  "OPS03-BP03": {
+    "choice_id": "ops_org_culture_team_enc_escalation",
+    "pillar": "operationalExcellence",
+    "question_id": "org-culture",
+    "title": "Escalation is encouraged",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_org_culture_team_enc_escalation.html"
+  },
+  "OPS03-BP04": {
+    "choice_id": "ops_org_culture_effective_comms",
+    "pillar": "operationalExcellence",
+    "question_id": "org-culture",
+    "title": "Communications are timely, clear, and actionable",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_org_culture_effective_comms.html"
+  },
+  "OPS03-BP05": {
+    "choice_id": "ops_org_culture_team_enc_experiment",
+    "pillar": "operationalExcellence",
+    "question_id": "org-culture",
+    "title": "Experimentation is encouraged",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_org_culture_team_enc_experiment.html"
+  },
+  "OPS03-BP06": {
+    "choice_id": "ops_org_culture_team_enc_learn",
+    "pillar": "operationalExcellence",
+    "question_id": "org-culture",
+    "title": "Team members are encouraged to maintain and grow their skill sets",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_org_culture_team_enc_learn.html"
+  },
+  "OPS03-BP07": {
+    "choice_id": "ops_org_culture_team_res_appro",
+    "pillar": "operationalExcellence",
+    "question_id": "org-culture",
+    "title": "Resource teams appropriately",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_org_culture_team_res_appro.html"
+  },
+  "OPS04-BP01": {
+    "choice_id": "ops_observability_identify_kpis",
+    "pillar": "operationalExcellence",
+    "question_id": "observability",
+    "title": "Identify key performance indicators",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_observability_identify_kpis.html"
+  },
+  "OPS04-BP02": {
+    "choice_id": "ops_observability_application_telemetry",
+    "pillar": "operationalExcellence",
+    "question_id": "observability",
+    "title": "Implement application telemetry",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_observability_application_telemetry.html"
+  },
+  "OPS04-BP03": {
+    "choice_id": "ops_observability_customer_telemetry",
+    "pillar": "operationalExcellence",
+    "question_id": "observability",
+    "title": "Implement user experience telemetry",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_observability_customer_telemetry.html"
+  },
+  "OPS04-BP04": {
+    "choice_id": "ops_observability_dependency_telemetry",
+    "pillar": "operationalExcellence",
+    "question_id": "observability",
+    "title": "Implement dependency telemetry",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_observability_dependency_telemetry.html"
+  },
+  "OPS04-BP05": {
+    "choice_id": "ops_observability_dist_trace",
+    "pillar": "operationalExcellence",
+    "question_id": "observability",
+    "title": "Implement distributed tracing",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_observability_dist_trace.html"
+  },
+  "OPS05-BP01": {
+    "choice_id": "ops_dev_integ_version_control",
+    "pillar": "operationalExcellence",
+    "question_id": "dev-integ",
+    "title": "Use version control",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_dev_integ_version_control.html"
+  },
+  "OPS05-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS05-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS05-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS05-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS05-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS05-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS05-BP08": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS05-BP09": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS05-BP10": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS06-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS06-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS06-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS06-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS07-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS07-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS07-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS07-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS07-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS07-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS08-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS08-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS08-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS08-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS08-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS09-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS09-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS09-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS10-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS10-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS10-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS10-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS10-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS10-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS10-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS11-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS11-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS11-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS11-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS11-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS11-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS11-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS11-BP08": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "OPS11-BP09": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF01-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF01-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF01-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF01-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF01-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF01-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF01-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF02-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF02-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF02-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF02-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF02-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF02-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF03-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF03-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF03-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF03-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF03-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF04-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF04-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF04-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF04-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF04-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF04-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF04-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF05-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF05-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF05-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF05-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF05-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF05-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "PERF05-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL01-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL01-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL01-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL01-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL01-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL01-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL02-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL02-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL02-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL02-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL02-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL03-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL03-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL03-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL04-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL04-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL04-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL04-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL05-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL05-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL05-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL05-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL05-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL05-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL05-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL06-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL06-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL06-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL06-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL06-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL06-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL06-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL07-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL07-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL07-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL07-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL08-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL08-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL08-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL08-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL08-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL09-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL09-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL09-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL09-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL10-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL10-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL10-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL11-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL11-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL11-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL11-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL11-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL11-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL11-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL12-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL12-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL12-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL12-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL12-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL13-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL13-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL13-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL13-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "REL13-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC01-BP01": {
+    "choice_id": "sec_securely_operate_multi_accounts",
+    "pillar": "security",
+    "question_id": "securely-operate",
+    "title": "Separate workloads using accounts",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/sec_securely_operate_multi_accounts.html"
+  },
+  "SEC01-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC01-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC01-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC01-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC01-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC01-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC01-BP08": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC02-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC02-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC02-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC02-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC02-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC02-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC03-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC03-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC03-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC03-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC03-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC03-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC03-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC03-BP08": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC03-BP09": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC04-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC04-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC04-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC04-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC05-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC05-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC05-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC05-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC06-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC06-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC06-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC06-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC06-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC07-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC07-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC07-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC07-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC08-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC08-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC08-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC08-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC09-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC09-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC09-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC10-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC10-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC10-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC10-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC10-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC10-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC10-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC10-BP08": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC11-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC11-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC11-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC11-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC11-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC11-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC11-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SEC11-BP08": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS01-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS02-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS02-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS02-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS02-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS02-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS02-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS03-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS03-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS03-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS03-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS03-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS04-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS04-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS04-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS04-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS04-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS04-BP06": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS04-BP07": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS04-BP08": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS05-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS05-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS05-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS05-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS06-BP01": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS06-BP02": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS06-BP03": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS06-BP04": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  },
+  "SUS06-BP05": {
+    "choice_id": "",
+    "pillar": "",
+    "question_id": "",
+    "title": "",
+    "url": ""
+  }
+}
