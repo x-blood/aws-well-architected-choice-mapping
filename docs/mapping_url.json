@@ -130,7 +130,7 @@
     "PERF02-BP04": "https://docs.aws.amazon.com/wellarchitected/latest/performance-efficiency-pillar/perf_compute_hardware_configure_and_right_size_compute_resources.html",
     "PERF02-BP05": "https://docs.aws.amazon.com/wellarchitected/latest/performance-efficiency-pillar/perf_compute_hardware_scale_compute_resources_dynamically.html",
     "PERF02-BP06": "https://docs.aws.amazon.com/wellarchitected/latest/performance-efficiency-pillar/perf_compute_hardware_compute_accelerators.html",
-    "PERF03-BP01": "",
+    "PERF03-BP01": "https://docs.aws.amazon.com/wellarchitected/latest/performance-efficiency-pillar/perf_data_use_purpose_built_data_store.html",
     "PERF03-BP02": "",
     "PERF03-BP03": "",
     "PERF03-BP04": "",
