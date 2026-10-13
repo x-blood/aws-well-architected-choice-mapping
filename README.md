@@ -1,108 +1,52 @@
-# AWS Well-Architected Best Practices Checklist
+# AWS Well-Architected Best Practice Mapping
 
-AWS Well-Architected Frameworkの6つの柱に基づいたベストプラクティスチェックリスト集です。
+AWS Well-Architected Framework の `ChoiceId`（Well-Architected Tool API が返す識別子）と、
+ベストプラクティスID（例: `COST01-BP01`）、タイトル（英語/日本語）、ドキュメントURLを対応づけるマッピングデータです。
 
-## 概要
+Well-Architected Tool の API（`list-answers` / `get-answer` など）は BP-ID も BP 単位のURLも返さないため、
+API の結果から BP-ID やドキュメントURLを引くために使います。
 
-このプロジェクトでは、生成AIとMCPサーバを活用してAWS Well-Architected Frameworkのベストプラクティス情報にアクセスし、構造化された日本語チェックリストに変換しています。
+## ファイル
 
-### プロジェクト統計
+| ファイル | 内容 |
+|---|---|
+| `docs/choice_mapping.json` | `choice_id` をキーとするマッピング（正）。307件 |
+| `docs/mapping_url.json` | BP-ID をキーとする旧マッピング（en/ja URL）。将来削除予定 |
+| `docs/bp_choice_mapping.json` | BP-ID をキーとする旧マッピング。`choice_id` が未入力のものが多い。将来削除予定 |
 
-総計: **307** ベストプラクティス
+## `docs/choice_mapping.json` の構造
 
-詳細は`docs/mapping_url.json`で管理されています。
-
-## 運用プロセス
-
-### 1. チェックリストの生成
-
-Implementation guidanceから実行可能なチェックリスト項目を作成します：
-
-- 技術的精度を保持しながら日本語に翻訳
-- 実用的な使用のためにチェックボックス項目として書式設定
-- 適切なディレクトリ構造に保存
-
-#### チェックリスト生成プロンプト
-
-以下のプロンプトを使用してチェックリストを生成します：
-
-```
-「[PREFIX][XX]-BP[YY]」のベストプラクティスを満たすために実施すべきことをリストアップしてチェックリストを作成してください。
-フォーマットはmarkdownです。
-チェックリストにはチェックボックスを付与してください。
-「Implementation guidance」を参照が情報源です。情報源から取得した内容から厳密にチェックリストを作成してください。ただし、「Implementation guidance」からネストされている「Customer example」や「Implementation steps」は情報源として扱わないでください。
-1文に対しては1つのチェックリストである必要があります。出力したドキュメントはlenses/aws_well-architected_framework/[pillar_name]に配置してください。
-日本語へ翻訳してください。
-```
-
-#### プロセスガイドライン
-
-Implementation Guidanceからチェックリストへ変換する際のルール：
-
-1. **アクション項目の特定**: 命令文と推奨事項を探す
-2. **1文 = 1チェックボックス**: 複雑な文を個別のアクションに分割
-3. **技術的精度の維持**: AWSサービス名と技術用語を保持
-4. **関連項目のグループ化**: 論理的なセクションヘッダーの下に整理
-
-#### 日本語翻訳パターン
-
-- **Understand** → 理解する
-- **Identify** → 特定する
-- **Establish** → 確立する
-- **Define** → 定義する
-- **Implement** → 実装する
-- **Provide** → 提供する
-
-### 2. BP-Choiceマッピング情報の生成
-
-手作業で作成したチェックリストをAWS Well-Architected APIデータと接続します。
-
-#### マッピングスクリプトの実行
-
-```bash
-python3 scripts/complete_bp_mapping.py
+```json
+{
+  "lens_alias": "wellarchitected",
+  "lens_version": "2025-02-25T08-00-00",
+  "choices": {
+    "ops_priorities_ext_cust_needs": {
+      "bp_id": "OPS01-BP01",
+      "pillar_id": "operationalExcellence",
+      "question_id": "priorities",
+      "title": { "en": "Evaluate external customer needs", "ja": "外部顧客のニーズを評価する" },
+      "url": {
+        "en": "https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/ops_priorities_ext_cust_needs.html",
+        "ja": "https://docs.aws.amazon.com/ja_jp/wellarchitected/latest/operational-excellence-pillar/ops_priorities_ext_cust_needs.html"
+      }
+    }
+  }
+}
 ```
 
-これにより`docs/bp_choice_mapping.json`が生成され、以下の情報が含まれます：
+- `choice_id` と URL 末尾は一致しない場合があります（例: `SEC05-BP04`）。URL は生成せず、確認済みのものを保持しています。
+- `title.en` は API の `Title`、`title.ja` は Well-Architected Tool の `helpful-resources` ページ（`ja`）から取得しています。
+  ドキュメントの日本語ページタイトルとは表記が異なる場合があります。
+- `lens_version` は取得時点のレンズのバージョンです。レンズ更新時は再生成して差分を確認してください。
 
-- BP IDからChoice IDへのマッピング
-- ピラーと質問情報
-- API互換データ構造
+## 生成方法の概要
 
-#### 前提条件
+1. 一時的な Workload を作成し、`list-answers`（`NextToken` を辿る）で全 `ChoiceId` と英語タイトルを取得
+2. 英語タイトルと BP のドキュメントページのタイトルを突き合わせて BP-ID を対応づけ（一致しないものは URL 末尾で補完）
+3. `helpful-resources` ページの日本語版から日本語タイトルを取得
+4. 一時 Workload を削除
 
-- AWSプロファイル`xblood`が設定済み
-- 東京リージョンにテストワークロード
-- `docs/mapping_url.json`が手作業で維持されている
+## 過去の内容
 
-## Q Developer CLI 使用例
-
-Q Developer CLIで効率的にベストプラクティス処理を行うための指示例です。
-
-### 品質確認指示
-
-```
-作成したチェックリストが以下の基準を満たしているか確認してください：
-- 各項目が実行可能なアクション
-- 1文1項目の原則
-- 日本語翻訳が自然
-- 技術用語が適切に保持
-- チェックボックス形式
-```
-
-## 品質保証の観点
-
-### コンテンツ検証
-
-- Implementation guidanceが正確にキャプチャされていることを確認
-- 全ベストプラクティスにわたる完全性をチェック
-- 一貫した書式設定と構造を確保
-
-### チェックリスト検証
-
-- 各チェックリスト項目は実行可能であるべき
-- 項目は具体的で測定可能であるべき
-- 日本語翻訳は自然で正確であるべき
-- 技術用語は一貫性を保つべき
-
-
+以前このリポジトリで管理していたBPチェックリスト（`lenses/`）などは、`feature/lens/aws_well-architected_framework` ブランチに残っています。
