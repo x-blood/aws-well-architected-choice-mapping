@@ -48,6 +48,11 @@ API の結果から BP-ID やドキュメントURLを引くために使います
 3. `helpful-resources` ページの日本語版から日本語タイトルを取得
 4. 一時 Workload を削除
 
+## ライセンス
+
+[MIT License](LICENSE) です。
+ただし、ベストプラクティスのタイトルやドキュメントURLなど、AWS が作成したコンテンツの権利は AWS に帰属します。
+
 ## 過去の内容
 
 以前このリポジトリで管理していたBPチェックリスト（`lenses/`）などは、`feature/lens/aws_well-architected_framework` ブランチに残っています。
