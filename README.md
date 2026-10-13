@@ -10,9 +10,10 @@ API の結果から BP-ID やドキュメントURLを引くために使います
 
 | ファイル | 内容 |
 |---|---|
-| `docs/choice_mapping.json` | `choice_id` をキーとするマッピング（正）。307件 |
-| `docs/mapping_url.json` | BP-ID をキーとする旧マッピング（en/ja URL）。将来削除予定 |
-| `docs/bp_choice_mapping.json` | BP-ID をキーとする旧マッピング。`choice_id` が未入力のものが多い。将来削除予定 |
+| `docs/choice_mapping.json` | `choice_id` をキーとするマッピング。307件 |
+
+旧マッピング（`mapping_url.json`、`bp_choice_mapping.json`）は、内容が `choice_mapping.json` に含まれるため削除しました。
+必要な場合は git の履歴から参照できます。
 
 ## `docs/choice_mapping.json` の構造
 
