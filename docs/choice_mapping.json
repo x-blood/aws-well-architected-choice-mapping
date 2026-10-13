@@ -1,6 +1,407 @@
 {
   "lens_alias": "wellarchitected",
   "lens_version": "2025-02-25T08-00-00",
+  "questions": {
+    "priorities": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you determine what your priorities are?",
+        "ja": null
+      }
+    },
+    "ops-model": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you structure your organization to support your business outcomes?",
+        "ja": null
+      }
+    },
+    "org-culture": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How does your organizational culture support your business outcomes?",
+        "ja": null
+      }
+    },
+    "observability": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you implement observability in your workload?",
+        "ja": null
+      }
+    },
+    "dev-integ": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you reduce defects, ease remediation, and improve flow into production?",
+        "ja": null
+      }
+    },
+    "mit-deploy-risks": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you mitigate deployment risks?",
+        "ja": null
+      }
+    },
+    "ready-to-support": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you know that you are ready to support a workload?",
+        "ja": null
+      }
+    },
+    "workload-observability": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you utilize workload observability in your organization?",
+        "ja": null
+      }
+    },
+    "operations-health": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you understand the health of your operations?",
+        "ja": null
+      }
+    },
+    "event-response": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you manage workload and operations events?",
+        "ja": null
+      }
+    },
+    "evolve-ops": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you evolve operations?",
+        "ja": null
+      }
+    },
+    "securely-operate": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you securely operate your workload?",
+        "ja": null
+      }
+    },
+    "identities": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you manage identities for people and machines?",
+        "ja": null
+      }
+    },
+    "permissions": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you manage permissions for people and machines?",
+        "ja": null
+      }
+    },
+    "detect-investigate-events": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you detect and investigate security events?",
+        "ja": null
+      }
+    },
+    "network-protection": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you protect your network resources?",
+        "ja": null
+      }
+    },
+    "protect-compute": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you protect your compute resources?",
+        "ja": null
+      }
+    },
+    "data-classification": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you classify your data?",
+        "ja": null
+      }
+    },
+    "protect-data-rest": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you protect your data at rest?",
+        "ja": null
+      }
+    },
+    "protect-data-transit": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you protect your data in transit?",
+        "ja": null
+      }
+    },
+    "incident-response": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you anticipate, respond to, and recover from incidents?",
+        "ja": null
+      }
+    },
+    "application-security": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you incorporate and validate the security properties of applications throughout the design, development, and deployment lifecycle?",
+        "ja": null
+      }
+    },
+    "manage-service-limits": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you manage service quotas and constraints?",
+        "ja": null
+      }
+    },
+    "planning-network-topology": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you plan your network topology?",
+        "ja": null
+      }
+    },
+    "service-architecture": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you design your workload service architecture?",
+        "ja": null
+      }
+    },
+    "prevent-interaction-failure": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you design interactions in a distributed system to prevent failures?",
+        "ja": null
+      }
+    },
+    "mitigate-interaction-failure": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you design interactions in a distributed system to mitigate or withstand failures?",
+        "ja": null
+      }
+    },
+    "monitor-aws-resources": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you monitor workload resources?",
+        "ja": null
+      }
+    },
+    "adapt-to-changes": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you design your workload to adapt to changes in demand?",
+        "ja": null
+      }
+    },
+    "tracking-change-management": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you implement change?",
+        "ja": null
+      }
+    },
+    "backing-up-data": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you back up data?",
+        "ja": null
+      }
+    },
+    "fault-isolation": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you use fault isolation to protect your workload?",
+        "ja": null
+      }
+    },
+    "withstand-component-failures": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you design your workload to withstand component failures?",
+        "ja": null
+      }
+    },
+    "testing-resiliency": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you test reliability?",
+        "ja": null
+      }
+    },
+    "planning-for-recovery": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you plan for disaster recovery (DR)?",
+        "ja": null
+      }
+    },
+    "performing-architecture": {
+      "pillar_id": "performance",
+      "title": {
+        "en": "How do you select the appropriate cloud resources and architecture patterns for your workload?",
+        "ja": null
+      }
+    },
+    "compute-hardware": {
+      "pillar_id": "performance",
+      "title": {
+        "en": "How do you select and use compute resources in your workload?",
+        "ja": null
+      }
+    },
+    "data-management": {
+      "pillar_id": "performance",
+      "title": {
+        "en": "How do you store, manage, and access data in your workload?",
+        "ja": null
+      }
+    },
+    "networking": {
+      "pillar_id": "performance",
+      "title": {
+        "en": "How do you select and configure networking resources in your workload?",
+        "ja": null
+      }
+    },
+    "process-culture": {
+      "pillar_id": "performance",
+      "title": {
+        "en": "What process do you use to support more performance efficiency for your workload?",
+        "ja": null
+      }
+    },
+    "cloud-financial-management": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you implement cloud financial management?",
+        "ja": null
+      }
+    },
+    "govern-usage": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you govern usage?",
+        "ja": null
+      }
+    },
+    "monitor-usage": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you monitor your cost and usage?",
+        "ja": null
+      }
+    },
+    "decomissioning-resources": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you decommission resources?",
+        "ja": null
+      }
+    },
+    "select-service": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you evaluate cost when you select services?",
+        "ja": null
+      }
+    },
+    "type-size-number-resources": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you meet cost targets when you select resource type, size and number?",
+        "ja": null
+      }
+    },
+    "pricing-model": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you use pricing models to reduce cost?",
+        "ja": null
+      }
+    },
+    "data-transfer": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you plan for data transfer charges?",
+        "ja": null
+      }
+    },
+    "manage-demand-resources": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you manage demand, and supply resources?",
+        "ja": null
+      }
+    },
+    "evaluate-new-services": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you evaluate new services?",
+        "ja": null
+      }
+    },
+    "evaluate-cost-effort": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you evaluate the cost of effort?",
+        "ja": null
+      }
+    },
+    "sus_region": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do you select Regions for your workload?",
+        "ja": null
+      }
+    },
+    "sus_user": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do you align cloud resources to your demand?",
+        "ja": null
+      }
+    },
+    "sus_software": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do you take advantage of software and architecture patterns to support your sustainability goals?",
+        "ja": null
+      }
+    },
+    "sus_data": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do you take advantage of data management policies and patterns to support your sustainability goals?",
+        "ja": null
+      }
+    },
+    "sus_hardware": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do you select and use cloud hardware and services in your architecture to support your sustainability goals?",
+        "ja": null
+      }
+    },
+    "sus_dev": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do your organizational processes support your sustainability goals?",
+        "ja": null
+      }
+    }
+  },
   "choices": {
     "ops_priorities_ext_cust_needs": {
       "bp_id": "OPS01-BP01",
