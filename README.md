@@ -21,6 +21,12 @@ API の結果から BP-ID やドキュメントURLを引くために使います
 {
   "lens_alias": "wellarchitected",
   "lens_version": "2025-02-25T08-00-00",
+  "questions": {
+    "priorities": {
+      "pillar_id": "operationalExcellence",
+      "title": { "en": "How do you determine what your priorities are?", "ja": "優先順位はどのように決定すればよいでしょうか?" }
+    }
+  },
   "choices": {
     "ops_priorities_ext_cust_needs": {
       "bp_id": "OPS01-BP01",
@@ -36,6 +42,8 @@ API の結果から BP-ID やドキュメントURLを引くために使います
 }
 ```
 
+- `questions` は質問（Well-Architected Tool の Question）単位の情報です。`choices` の `question_id` から参照します。57件。
+- `questions.*.title.en` は API の `QuestionTitle` です。`title.ja` は API から取得できないため、Well-Architected Tool（マネジメントコンソール）の表示を手作業でコピーしています。全角・半角の記号（`?` と `？` など）はコンソールの表記のままで、統一していません。
 - `choice_id` と URL 末尾は一致しない場合があります（例: `SEC05-BP04`）。URL は生成せず、確認済みのものを保持しています。
 - `title.en` は API の `Title`、`title.ja` は Well-Architected Tool の `helpful-resources` ページ（`ja`）から取得しています。
   ドキュメントの日本語ページタイトルとは表記が異なる場合があります。

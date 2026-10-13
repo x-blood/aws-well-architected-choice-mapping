@@ -1,6 +1,407 @@
 {
   "lens_alias": "wellarchitected",
   "lens_version": "2025-02-25T08-00-00",
+  "questions": {
+    "priorities": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you determine what your priorities are?",
+        "ja": "優先順位はどのように決定すればよいでしょうか?"
+      }
+    },
+    "ops-model": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you structure your organization to support your business outcomes?",
+        "ja": "ビジネスの成果をサポートするために、組織をどのように構築しますか?"
+      }
+    },
+    "org-culture": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How does your organizational culture support your business outcomes?",
+        "ja": "組織の文化はビジネスの成果をどのようにサポートしますか?"
+      }
+    },
+    "observability": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you implement observability in your workload?",
+        "ja": "オブザーバビリティをワークロードに実装するにはどうすればよいでしょうか?"
+      }
+    },
+    "dev-integ": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you reduce defects, ease remediation, and improve flow into production?",
+        "ja": "どのように欠陥を減らし、修正を容易にして、本番環境へのフローを改善するのですか?"
+      }
+    },
+    "mit-deploy-risks": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you mitigate deployment risks?",
+        "ja": "どのようにデプロイのリスクを軽減しますか?"
+      }
+    },
+    "ready-to-support": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you know that you are ready to support a workload?",
+        "ja": "ワークロードをサポートする準備が整っていることはどうすれば確認できるでしょうか?"
+      }
+    },
+    "workload-observability": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you utilize workload observability in your organization?",
+        "ja": "組織でワークロードのオブザーバビリティを活用するにはどうすればよいでしょうか?"
+      }
+    },
+    "operations-health": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you understand the health of your operations?",
+        "ja": "オペレーションの正常性をどのように把握しますか?"
+      }
+    },
+    "event-response": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you manage workload and operations events?",
+        "ja": "ワークロードと運用イベントはどのように管理しますか?"
+      }
+    },
+    "evolve-ops": {
+      "pillar_id": "operationalExcellence",
+      "title": {
+        "en": "How do you evolve operations?",
+        "ja": "オペレーションを進化させる方法"
+      }
+    },
+    "securely-operate": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you securely operate your workload?",
+        "ja": "ワークロードを安全に運用するには、どうすればよいですか?"
+      }
+    },
+    "identities": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you manage identities for people and machines?",
+        "ja": "ユーザー ID とマシン ID はどのように管理したらよいでしょうか?"
+      }
+    },
+    "permissions": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you manage permissions for people and machines?",
+        "ja": "人とマシンのアクセス許可はどのように管理すればよいでしょうか?"
+      }
+    },
+    "detect-investigate-events": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you detect and investigate security events?",
+        "ja": "セキュリティイベントをどのように検出し、調査していますか？"
+      }
+    },
+    "network-protection": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you protect your network resources?",
+        "ja": "ネットワークリソースをどのように保護しますか?"
+      }
+    },
+    "protect-compute": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you protect your compute resources?",
+        "ja": "コンピューティングリソースをどのように保護していますか?"
+      }
+    },
+    "data-classification": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you classify your data?",
+        "ja": "どのようにデータを分類していますか?"
+      }
+    },
+    "protect-data-rest": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you protect your data at rest?",
+        "ja": "保管時のデータをどのように保護していますか?"
+      }
+    },
+    "protect-data-transit": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you protect your data in transit?",
+        "ja": "転送時のデータをどのように保護していますか?"
+      }
+    },
+    "incident-response": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you anticipate, respond to, and recover from incidents?",
+        "ja": "インシデントの予測、対応、復旧はどのように行いますか?"
+      }
+    },
+    "application-security": {
+      "pillar_id": "security",
+      "title": {
+        "en": "How do you incorporate and validate the security properties of applications throughout the design, development, and deployment lifecycle?",
+        "ja": "設計、開発、デプロイのライフサイクル全体を通じて、アプリケーションのセキュリティ特性をどのように組み込み、検証すればよいのでしょうか?"
+      }
+    },
+    "manage-service-limits": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you manage service quotas and constraints?",
+        "ja": "サービスクォータと制約はどのように管理しますか?"
+      }
+    },
+    "planning-network-topology": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you plan your network topology?",
+        "ja": "ネットワークトポロジをどのように計画しますか?"
+      }
+    },
+    "service-architecture": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you design your workload service architecture?",
+        "ja": "どのようにワークロードサービスアーキテクチャを設計すればよいですか?"
+      }
+    },
+    "prevent-interaction-failure": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you design interactions in a distributed system to prevent failures?",
+        "ja": "障害を防ぐために、分散システムの操作をどのように設計しますか?"
+      }
+    },
+    "mitigate-interaction-failure": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you design interactions in a distributed system to mitigate or withstand failures?",
+        "ja": "障害を緩和または耐えるために、分散システムの操作をどのように設計しますか?"
+      }
+    },
+    "monitor-aws-resources": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you monitor workload resources?",
+        "ja": "ワークロードリソースをモニタリングするにはどうすればよいですか?"
+      }
+    },
+    "adapt-to-changes": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you design your workload to adapt to changes in demand?",
+        "ja": "需要の変化に適応するようにワークロードを設計するには、どうすればよいですか?"
+      }
+    },
+    "tracking-change-management": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you implement change?",
+        "ja": "変更はどのように実装するのですか?"
+      }
+    },
+    "backing-up-data": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you back up data?",
+        "ja": "データはどのようにバックアップするのですか?"
+      }
+    },
+    "fault-isolation": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you use fault isolation to protect your workload?",
+        "ja": "ワークロードを保護するために障害分離をどのように使用しますか?"
+      }
+    },
+    "withstand-component-failures": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you design your workload to withstand component failures?",
+        "ja": "コンポーネントの障害に耐えるようにワークロードを設計するにはどうすればよいですか?"
+      }
+    },
+    "testing-resiliency": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you test reliability?",
+        "ja": "どのように信頼性をテストしますか?"
+      }
+    },
+    "planning-for-recovery": {
+      "pillar_id": "reliability",
+      "title": {
+        "en": "How do you plan for disaster recovery (DR)?",
+        "ja": "災害対策 (DR) はどのように計画するのですか?"
+      }
+    },
+    "performing-architecture": {
+      "pillar_id": "performance",
+      "title": {
+        "en": "How do you select the appropriate cloud resources and architecture patterns for your workload?",
+        "ja": "ワークロードに適したクラウドリソースとアーキテクチャパターンを選択する方法を教えてください。"
+      }
+    },
+    "compute-hardware": {
+      "pillar_id": "performance",
+      "title": {
+        "en": "How do you select and use compute resources in your workload?",
+        "ja": "コンピューティングリソースを選択し、ワークロードで使用するにはどうすればよいでしょうか?"
+      }
+    },
+    "data-management": {
+      "pillar_id": "performance",
+      "title": {
+        "en": "How do you store, manage, and access data in your workload?",
+        "ja": "ワークロード内のデータはどのように保存、管理、アクセスすればよいでしょうか?"
+      }
+    },
+    "networking": {
+      "pillar_id": "performance",
+      "title": {
+        "en": "How do you select and configure networking resources in your workload?",
+        "ja": "ワークロード内のネットワークリソースはどのように選択して構成すればよいでしょうか?"
+      }
+    },
+    "process-culture": {
+      "pillar_id": "performance",
+      "title": {
+        "en": "What process do you use to support more performance efficiency for your workload?",
+        "ja": "ワークロードのパフォーマンス効率を高めるために、どのようなプロセスを使用していますか?"
+      }
+    },
+    "cloud-financial-management": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you implement cloud financial management?",
+        "ja": "クラウド財務管理はどのように実装しますか?"
+      }
+    },
+    "govern-usage": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you govern usage?",
+        "ja": "使用状況をどのように管理しますか?"
+      }
+    },
+    "monitor-usage": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you monitor your cost and usage?",
+        "ja": "コストと使用量はどのように監視すればよいでしょうか?"
+      }
+    },
+    "decomissioning-resources": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you decommission resources?",
+        "ja": "不要なリソースをどのように削除しますか？"
+      }
+    },
+    "select-service": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you evaluate cost when you select services?",
+        "ja": "サービスを選択するとき、どのようにコストを評価しますか?"
+      }
+    },
+    "type-size-number-resources": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you meet cost targets when you select resource type, size and number?",
+        "ja": "コストターゲットに合わせて、リソースタイプ、リソースサイズ、およびリソース数を選択するには、どうすればよいですか?"
+      }
+    },
+    "pricing-model": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you use pricing models to reduce cost?",
+        "ja": "コストを削減するには、料金モデルをどのように使用したらよいでしょうか?"
+      }
+    },
+    "data-transfer": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you plan for data transfer charges?",
+        "ja": "データ転送料金についてどのように計画していますか？"
+      }
+    },
+    "manage-demand-resources": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you manage demand, and supply resources?",
+        "ja": "どのように需要を管理し、リソースを供給しますか?"
+      }
+    },
+    "evaluate-new-services": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you evaluate new services?",
+        "ja": "新しいサービスをどのように評価していますか？"
+      }
+    },
+    "evaluate-cost-effort": {
+      "pillar_id": "costOptimization",
+      "title": {
+        "en": "How do you evaluate the cost of effort?",
+        "ja": "労力コストを評価する方法"
+      }
+    },
+    "sus_region": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do you select Regions for your workload?",
+        "ja": "ワークロードにリージョンを選択する方法は?"
+      }
+    },
+    "sus_user": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do you align cloud resources to your demand?",
+        "ja": "クラウドリソースを需要に合わせる方法は?"
+      }
+    },
+    "sus_software": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do you take advantage of software and architecture patterns to support your sustainability goals?",
+        "ja": "ソフトウェアとアーキテクチャのパターンをどのように利用して、持続可能性目標を目指しますか?"
+      }
+    },
+    "sus_data": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do you take advantage of data management policies and patterns to support your sustainability goals?",
+        "ja": "データ管理のポリシーとパターンをどのように利用して、持続可能性目標を達成しますか?"
+      }
+    },
+    "sus_hardware": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do you select and use cloud hardware and services in your architecture to support your sustainability goals?",
+        "ja": "アーキテクチャでクラウドのハードウェアとサービスをどのように選択して、持続可能性目標を達成しますか?"
+      }
+    },
+    "sus_dev": {
+      "pillar_id": "sustainability",
+      "title": {
+        "en": "How do your organizational processes support your sustainability goals?",
+        "ja": "組織のプロセスは、持続可能性目標の達成にどのように役立ちますか?"
+      }
+    }
+  },
   "choices": {
     "ops_priorities_ext_cust_needs": {
       "bp_id": "OPS01-BP01",
